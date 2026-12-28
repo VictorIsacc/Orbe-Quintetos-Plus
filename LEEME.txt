@@ -1,4 +1,4 @@
-ORBE QUINTETOS PLUS 6/49 · PWA 1.2
+ORBE QUINTETOS PLUS 6/49 · PWA 1.5.1
 Orbe Technology Company · By Vigabar
 
 ACTUALIZACIÓN: si ya la publicaste, sustituye los archivos del mismo repositorio (incluida la carpeta icons). No cambies la URL ni el ID de la PWA.
@@ -28,3 +28,12 @@ Las tarjetas de residuos muestran los recuentos externos e internos por separado
 Una combinación interna está asociada a seis quintetos: las filas de la matriz
 se solapan, pero el total, los filtros y los archivos exportados no duplican apuestas.
 El CSV incluye el tipo y los quintetos asociados separados por |.
+
+NOVEDAD 1.3: tablas 8×6, 7×7, 6×8, 5×9 sin repetidos, exclusiones, edición manual y aleatoria, lectura horizontal/vertical; comprobación histórica por categoría máxima de línea. Históricos Sacaloto al 26/12/2026: BONOPRIMI 13723, BONOLOTO 9490, PRIMITIVA 4233. Importación .xlsx/.xlsm local de columnas A:I, no ejecuta macros. El resultado no implica número de premios de apuestas múltiples ni importes.
+
+NOVEDAD 1.4: en Resultados, selecciona una suma residuo y pulsa Contrastar con histórico. Se conservan modo y quinteto filtrados; el histórico muestra las categorías, fechas, ambos residuos y números acertados de cada combinación de seis. También admite quintetos de cinco números como selección inicial (44 externas). Las coincidencias de más de 200.000 se pueden consultar por páginas, pero deben acotarse con filtros para exportar CSV.
+
+NOVEDAD 1.5: pestaña Globales para generar los quintetos y combinaciones de todas las líneas horizontales, verticales o ambas. Clasificación por residuo y tipo, filtro por línea de origen, exportación TXT/CSV sin duplicados y comprobación histórica del residuo global elegido. Guía Cómo funciona actualizada.
+Estudio histórico de quintetos: selecciona BONOPRIMI/BONOLOTO/PRIMITIVA, período y mínimo 3/4/5 aciertos. Filtra por días desde última coincidencia y posición respecto a la media, o selecciona manualmente. Se recalculan todas las combinaciones y residuos a partir de los quintetos elegidos. No es un predictor.
+
+1.5.1: actualización documental y de mensajes; sin cambios en el algoritmo de la versión 1.5. Consulta Cómo funciona para una guía paso a paso, tablas de totales y ejemplos de los filtros históricos.
