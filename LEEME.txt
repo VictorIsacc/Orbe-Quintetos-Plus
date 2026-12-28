@@ -1,4 +1,4 @@
-ORBE QUINTETOS PLUS 6/49 · PWA 1.1
+ORBE QUINTETOS PLUS 6/49 · PWA 1.2
 Orbe Technology Company · By Vigabar
 
 ACTUALIZACIÓN: si ya la publicaste, sustituye los archivos del mismo repositorio (incluida la carpeta icons). No cambies la URL ni el ID de la PWA.
@@ -20,3 +20,11 @@ Selecciones de 6 a 9 números, exactamente 5 números de la selección y uno ext
 Cabecera fija con sello corporativo y cuatro pestañas: Selección, Residuos, Quintetos y Resultados. Clasificación por suma residuo, matriz y filtros por quinteto, navegación por páginas, exportación TXT y CSV de todos los resultados filtrados, temas claro, oscuro y automático. Funciona sin conexión tras la primera carga y almacenamiento de sus recursos.
 
 No se publica automáticamente en GitHub. Mantén el ID permanente en futuras versiones; actualiza la versión de caché al cambiar recursos.
+
+NOVEDAD 1.2: selector de tipo (solo externas, solo internas, ambas).
+Internas únicas: C(n,6), respectivamente 1, 7, 28 y 84 para n=6,7,8,9.
+Totales de ambos tipos: 259, 889, 2.324 y 5.124.
+Las tarjetas de residuos muestran los recuentos externos e internos por separado.
+Una combinación interna está asociada a seis quintetos: las filas de la matriz
+se solapan, pero el total, los filtros y los archivos exportados no duplican apuestas.
+El CSV incluye el tipo y los quintetos asociados separados por |.
