@@ -1,0 +1,20 @@
+ORBE QUINTETOS PLUS 6/49 · PWA 1.0
+Orbe Technology Company · By Vigabar
+
+1. Descomprime el ZIP.
+2. Crea un repositorio nuevo en GitHub, por ejemplo orbe-quintetos-plus.
+3. Sube el contenido a la raíz del repositorio, conservando la carpeta icons.
+4. Activa GitHub Pages (Settings > Pages > Deploy from a branch > main > / root).
+5. Abre la dirección HTTPS publicada y usa la opción de instalación de tu navegador.
+
+ID permanente exclusivo: /orbe-technology-company/quintetos-plus-649-vigabar-e491b2
+Caché y preferencia de tema independientes. No sustituye a Orbe Quintetos ni a Orbe STAP.
+
+Selecciones de 6 a 9 números, exactamente 5 números de la selección y uno externo:
+6: 6 × 43 = 258
+7: 21 × 42 = 882
+8: 56 × 41 = 2.296
+9: 126 × 40 = 5.040
+Clasificación por suma residuo, matriz y filtros por quinteto, navegación por páginas, exportación TXT y CSV de todos los resultados filtrados, temas claro, oscuro y automático. Funciona sin conexión tras la primera carga y almacenamiento de sus recursos.
+
+No se publica automáticamente en GitHub. Mantén el ID permanente en futuras versiones; actualiza la versión de caché al cambiar recursos.

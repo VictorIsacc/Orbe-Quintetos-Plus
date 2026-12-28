@@ -1,0 +1,32 @@
+{
+  "id": "/orbe-technology-company/quintetos-plus-649-vigabar-e491b2",
+  "name": "Orbe Quintetos Plus 6/49",
+  "short_name": "Quintetos Plus",
+  "description": "Genera y clasifica por suma residuo todos los quintetos de una selección de 6 a 9 números, completados con un número externo.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#172e42",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
