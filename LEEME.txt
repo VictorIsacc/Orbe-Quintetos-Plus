@@ -1,4 +1,4 @@
-ORBE QUINTETOS PLUS 6/49 · PWA 1.6
+ORBE QUINTETOS PLUS 6/49 · PWA 1.7.1
 Orbe Technology Company · By Vigabar
 
 ACTUALIZACIÓN: si ya la publicaste, sustituye los archivos del mismo repositorio (incluida la carpeta icons). No cambies la URL ni el ID de la PWA.
@@ -39,3 +39,8 @@ Estudio histórico de quintetos: selecciona BONOPRIMI/BONOLOTO/PRIMITIVA, perío
 1.5.1: actualización documental y de mensajes; sin cambios en el algoritmo de la versión 1.5. Consulta Cómo funciona para una guía paso a paso, tablas de totales y ejemplos de los filtros históricos.
 
 NOVEDAD 1.6: cargar el Excel Sacaloto una sola vez; se leen las tres hojas BONOPRIMI, BONOLOTO y PRIMITIVA, se presentan sus cantidades y fechas y se guardan en localStorage. La modalidad es seleccionable en Histórico y Globales. El respaldo incorporado llega hasta el 26/12/2026.
+
+NOVEDAD 1.7: ordenar el histórico por fecha o categoría pulsando las cabeceras; categorías con color de texto. En Histórico, Depurar y exportar combinaciones permite excluir apuestas completas que hayan obtenido categorías exactas escogidas, en el período y modalidad seleccionados, con o sin filtro de residuos; exporta las conservadas en TXT/CSV y sus coincidencias históricas.
+Filtro de últimos N días naturales (0 = todo el período), calculado respecto al último sorteo disponible del intervalo. Rechazo manual mediante casillas de cada apuesta en el listado histórico y resumen; se combina con los descartes automáticos y el TXT incluye solo las conservadas. Al ordenar por categoría, los empates se ordenan del sorteo más reciente al más antiguo.
+
+1.7.1: guía ampliada con ejemplo de descarte de cinco aciertos recientes frente a antiguos, ordenación, rechazo manual y exportación TXT de las conservadas. Sin cambios en los algoritmos.
