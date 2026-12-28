@@ -1,4 +1,4 @@
-ORBE QUINTETOS PLUS 6/49 · PWA 1.5.1
+ORBE QUINTETOS PLUS 6/49 · PWA 1.6
 Orbe Technology Company · By Vigabar
 
 ACTUALIZACIÓN: si ya la publicaste, sustituye los archivos del mismo repositorio (incluida la carpeta icons). No cambies la URL ni el ID de la PWA.
@@ -37,3 +37,5 @@ NOVEDAD 1.5: pestaña Globales para generar los quintetos y combinaciones de tod
 Estudio histórico de quintetos: selecciona BONOPRIMI/BONOLOTO/PRIMITIVA, período y mínimo 3/4/5 aciertos. Filtra por días desde última coincidencia y posición respecto a la media, o selecciona manualmente. Se recalculan todas las combinaciones y residuos a partir de los quintetos elegidos. No es un predictor.
 
 1.5.1: actualización documental y de mensajes; sin cambios en el algoritmo de la versión 1.5. Consulta Cómo funciona para una guía paso a paso, tablas de totales y ejemplos de los filtros históricos.
+
+NOVEDAD 1.6: cargar el Excel Sacaloto una sola vez; se leen las tres hojas BONOPRIMI, BONOLOTO y PRIMITIVA, se presentan sus cantidades y fechas y se guardan en localStorage. La modalidad es seleccionable en Histórico y Globales. El respaldo incorporado llega hasta el 26/12/2026.
