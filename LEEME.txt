@@ -1,5 +1,7 @@
-ORBE QUINTETOS PLUS 6/49 · PWA 1.0
+ORBE QUINTETOS PLUS 6/49 · PWA 1.1
 Orbe Technology Company · By Vigabar
+
+ACTUALIZACIÓN: si ya la publicaste, sustituye los archivos del mismo repositorio (incluida la carpeta icons). No cambies la URL ni el ID de la PWA.
 
 1. Descomprime el ZIP.
 2. Crea un repositorio nuevo en GitHub, por ejemplo orbe-quintetos-plus.
@@ -15,6 +17,6 @@ Selecciones de 6 a 9 números, exactamente 5 números de la selección y uno ext
 7: 21 × 42 = 882
 8: 56 × 41 = 2.296
 9: 126 × 40 = 5.040
-Clasificación por suma residuo, matriz y filtros por quinteto, navegación por páginas, exportación TXT y CSV de todos los resultados filtrados, temas claro, oscuro y automático. Funciona sin conexión tras la primera carga y almacenamiento de sus recursos.
+Cabecera fija con sello corporativo y cuatro pestañas: Selección, Residuos, Quintetos y Resultados. Clasificación por suma residuo, matriz y filtros por quinteto, navegación por páginas, exportación TXT y CSV de todos los resultados filtrados, temas claro, oscuro y automático. Funciona sin conexión tras la primera carga y almacenamiento de sus recursos.
 
 No se publica automáticamente en GitHub. Mantén el ID permanente en futuras versiones; actualiza la versión de caché al cambiar recursos.
